@@ -1,0 +1,22 @@
+[
+  {
+    "id": "source:lemonde-lisnard-2026-09-11",
+    "title": "David Lisnard, candidat à la présidentielle de 2027, veut rester président de l’Association des maires de France",
+    "publisher": "Le Monde",
+    "url": "https://www.lemonde.fr/politique/article/2026/09/11/david-lisnard-candidat-a-la-presidentielle-de-2027-veut-rester-president-de-l-association-des-maires-de-france_6770544_823448.html",
+    "publishedAt": "2026-09-11",
+    "accessedAt": "2026-11-30",
+    "tier": "secondary_high",
+    "notes": "Utilisé uniquement pour établir des faits explicitement décrits dans la source."
+  },
+  {
+    "id": "source:leparisien-riner-2026-11-09",
+    "title": "Présidentielle 2027 : Teddy Riner se lance dans la compétition",
+    "publisher": "Le Parisien",
+    "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-je-suis-candidat-pour-dire-quon-peut-relever-la-france-teddy-riner-se-lance-dans-la-competition-09-11-2026-36MFSFMWDFGATLM2YGR3MDF4QI.php",
+    "publishedAt": "2026-11-09",
+    "accessedAt": "2026-11-30",
+    "tier": "secondary_high",
+    "notes": "Annonce de candidature rapportée par le média qui publie l'entretien."
+  }
+]
