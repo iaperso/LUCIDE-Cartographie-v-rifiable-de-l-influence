@@ -1,0 +1,14 @@
+[
+  {
+    "id": "evidence:lisnard-candidate-2027",
+    "sourceId": "source:lemonde-lisnard-2026-09-11",
+    "statement": "David Lisnard est candidat déclaré à l'élection présidentielle française de 2027.",
+    "locator": "Article du 11 septembre 2026"
+  },
+  {
+    "id": "evidence:riner-candidate-2027",
+    "sourceId": "source:leparisien-riner-2026-11-09",
+    "statement": "Teddy Riner a annoncé sa candidature à l'élection présidentielle française de 2027 le 9 novembre 2026.",
+    "locator": "Article et entretien du 9 novembre 2026"
+  }
+]
