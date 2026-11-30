@@ -1,0 +1,21 @@
+[
+  {
+    "id": "case:coherence-candidates-2027",
+    "title": "Test de cohérence — changement de domaine et candidature",
+    "purpose": "Vérifier que le moteur traite avec le même schéma une personnalité politique établie et une personnalité sportive devenue candidate, sans logique spécifique codée pour l'une ou l'autre.",
+    "entityIds": [
+      "person:david-lisnard",
+      "person:teddy-riner",
+      "campaign:presidentielle-france-2027"
+    ],
+    "relationIds": [
+      "relation:lisnard-candidate-2027",
+      "relation:riner-candidate-2027"
+    ],
+    "notes": [
+      "Cas de test uniquement.",
+      "Aucune question politique n'est codée dans le programme.",
+      "La suppression de ces fixtures ne doit modifier aucune logique applicative."
+    ]
+  }
+]

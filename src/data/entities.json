@@ -1,0 +1,38 @@
+[
+  {
+    "id": "person:david-lisnard",
+    "label": "David Lisnard",
+    "kind": "person",
+    "description": "Personnalité politique française utilisée comme cas pilote de cohérence.",
+    "attributes": {
+      "pilotOnly": true
+    }
+  },
+  {
+    "id": "org:nouvelle-energie",
+    "label": "Nouvelle Énergie",
+    "kind": "party",
+    "description": "Mouvement politique présidé par David Lisnard.",
+    "attributes": {
+      "pilotOnly": true
+    }
+  },
+  {
+    "id": "campaign:presidentielle-france-2027",
+    "label": "Élection présidentielle française de 2027",
+    "kind": "campaign",
+    "description": "Élection présidentielle française de 2027.",
+    "attributes": {
+      "pilotOnly": true
+    }
+  },
+  {
+    "id": "person:teddy-riner",
+    "label": "Teddy Riner",
+    "kind": "person",
+    "description": "Sportif français devenu candidat déclaré à l'élection présidentielle de 2027 ; cas pilote de changement de domaine.",
+    "attributes": {
+      "pilotOnly": true
+    }
+  }
+]

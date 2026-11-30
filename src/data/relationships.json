@@ -1,0 +1,28 @@
+[
+  {
+    "id": "relation:lisnard-candidate-2027",
+    "subjectId": "person:david-lisnard",
+    "predicate": "candidate_in",
+    "objectId": "campaign:presidentielle-france-2027",
+    "level": "corroborated",
+    "startDate": "2026-03-31",
+    "evidenceIds": ["evidence:lisnard-candidate-2027"],
+    "limitations": [
+      "Cette relation établit une candidature déclarée ; elle ne préjuge ni de la qualification formelle ni de l'issue électorale."
+    ],
+    "status": "active"
+  },
+  {
+    "id": "relation:riner-candidate-2027",
+    "subjectId": "person:teddy-riner",
+    "predicate": "candidate_in",
+    "objectId": "campaign:presidentielle-france-2027",
+    "level": "corroborated",
+    "startDate": "2026-11-09",
+    "evidenceIds": ["evidence:riner-candidate-2027"],
+    "limitations": [
+      "Cette relation établit une candidature déclarée ; elle ne préjuge ni de la qualification formelle ni de l'issue électorale."
+    ],
+    "status": "active"
+  }
+]
